@@ -5,7 +5,7 @@
 
 |Nombre   |Ubicación (url/directorio)   |Propósito   |
 |---|---|---|
-|dermo-app-web |https://github.com/JhonnatanZamudioMISO/dermo-app-web| Contiene código fuente de la aplicación Dermo App |
+|dermo-app-web |https://github.com/ProyectoIntegrador2023/dermo-app-web| Contiene código fuente de la aplicación Dermo App |
 
   
 ### Ramas
